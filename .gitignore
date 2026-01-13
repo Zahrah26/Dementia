@@ -1,0 +1,144 @@
+######################################
+# Python
+######################################
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+######################################
+# Virtual Environments
+######################################
+venv/
+.env/
+.env.*
+.venv/
+ENV/
+env/
+pip-wheel-metadata/
+
+######################################
+# Environment Variables
+######################################
+.env
+.env.local
+.env.dev
+.env.prod
+
+######################################
+# Jupyter / IPython
+######################################
+.ipynb_checkpoints/
+*.ipynb
+.profile_default/
+ipython_config.py
+
+######################################
+# Data / Datasets (VERY IMPORTANT)
+######################################
+data/
+datasets/
+raw_data/
+processed_data/
+*.csv
+*.tsv
+*.parquet
+*.h5
+*.hdf5
+*.npz
+
+######################################
+# Models / Checkpoints
+######################################
+models/
+checkpoints/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+*.joblib
+*.pkl
+
+######################################
+# Logs / Outputs
+######################################
+logs/
+*.log
+outputs/
+results/
+runs/
+wandb/
+mlruns/
+
+######################################
+# Experiment Tracking
+######################################
+.tensorboard/
+lightning_logs/
+ray_results/
+
+######################################
+# Streamlit
+######################################
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+######################################
+# Caches
+######################################
+.cache/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+######################################
+# OS Files
+######################################
+.DS_Store
+Thumbs.db
+desktop.ini
+
+######################################
+# IDEs / Editors
+######################################
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+
+######################################
+# Build / Distribution
+######################################
+build/
+dist/
+*.egg-info/
+.eggs/
+
+######################################
+# Docker
+######################################
+*.env.docker
+docker-compose.override.yml
+
+######################################
+# Secrets / Keys
+######################################
+*.pem
+*.key
+*.crt
+secrets/
+credentials/
+
+######################################
+# Temporary Files
+######################################
+tmp/
+temp/
+outputs/
+outputs_ablation_no_pause/
